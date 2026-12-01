@@ -2,7 +2,7 @@ Package: freightdatajp
 Title: Interregional Freight Flow Data for Japan
 Version: 0.0.0.9000
 Authors@R:
-    person("Mizuki", "Uchida", , "uchidamizuki@vivaldi.net", role = c("aut", "cre"))
+    person("Mizuki", "Uchida", , "dev@uchidamizuki.com", role = c("aut", "cre"))
 Description: Provides ready-to-use Japanese interregional freight flow
     data, starting with the interprefectural tables of the Net Freight
     Flow Census (the logistics census) published by the Ministry of Land,
